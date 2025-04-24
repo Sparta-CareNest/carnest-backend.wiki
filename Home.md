@@ -1,6 +1,6 @@
 # CareNest Wiki
 
-![Image](https://github.com/user-attachments/assets/4e274875-547e-4346-800a-c19af770c47e)
+![CareNest](https://github.com/user-attachments/assets/4e274875-547e-4346-800a-c19af770c47e)
 
 ## 기술적 의사소통
 
